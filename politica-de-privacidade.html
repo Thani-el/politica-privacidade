@@ -1,94 +1,61 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Política de Privacidade – Gerenciador de Alimentos</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 40px 24px;
-      color: #212121;
-      line-height: 1.7;
-      background: #fafafa;
-    }
-    h1 { font-size: 1.8rem; color: #1565C0; margin-bottom: 4px; }
-    h2 { font-size: 1.1rem; color: #1565C0; margin-top: 36px; }
-    p, li { font-size: 0.97rem; color: #424242; }
-    ul { padding-left: 20px; }
-    .atualizado { font-size: 0.85rem; color: #757575; margin-bottom: 32px; }
-    footer { margin-top: 48px; font-size: 0.82rem; color: #9E9E9E; border-top: 1px solid #e0e0e0; padding-top: 16px; }
-  </style>
-</head>
-<body>
+Política de Privacidade
+Gerenciador de Alimentos  ·  Última atualização: junho de 2026
 
-  <h1>Política de Privacidade</h1>
-  <p class="atualizado">Gerenciador de Alimentos &nbsp;·&nbsp; Última atualização: junho de 2026</p>
+1. Introdução
+O Gerenciador de Alimentos é um aplicativo desenvolvido para ajudar você a controlar o inventário da sua geladeira, congelador e despensa, evitando o desperdício de alimentos.
 
-  <p>
-    Esta Política de Privacidade descreve como o aplicativo <strong>Gerenciador de Alimentos</strong>
-    trata as informações dos seus usuários. Ao utilizar o aplicativo, você concorda com os termos
-    descritos neste documento.
-  </p>
+Esta Política de Privacidade descreve quais informações o aplicativo coleta, como as utiliza e como as protege. Ao usar o aplicativo, você concorda com os termos descritos aqui.
 
-  <h2>1. Coleta de dados</h2>
-  <p>
-    O <strong>Gerenciador de Alimentos não coleta, armazena, transmite nem compartilha nenhum dado
-    pessoal</strong> do usuário. Não há cadastro de conta, login, rastreamento de uso ou envio de
-    informações para servidores externos.
-  </p>
+2. Dados coletados e como são usados
+2.1 Dados armazenados localmente (no seu dispositivo)
+Os seguintes dados são criados e armazenados exclusivamente no seu dispositivo, em banco de dados local (SQLite), e nunca são enviados para nossos servidores:
 
-  <h2>2. Dados armazenados localmente</h2>
-  <p>
-    Todas as informações inseridas no aplicativo — como nomes de alimentos, quantidades e datas de
-    validade — são salvas exclusivamente no armazenamento interno do próprio dispositivo do usuário.
-    Esses dados nunca saem do aparelho e não são acessíveis por terceiros.
-  </p>
+Nomes, quantidades, datas de validade e localizações dos alimentos cadastrados
+Fotos dos itens tiradas pela câmera
+Lista de compras
+Preferências do aplicativo (tema, horário de notificações)
+Esses dados pertencem a você. Eles são removidos quando você desinstala o aplicativo.
 
-  <h2>3. Notificações</h2>
-  <p>
-    O aplicativo pode enviar notificações locais para alertar sobre itens próximos ao vencimento.
-    Essas notificações são geradas inteiramente no dispositivo e não envolvem comunicação com
-    nenhum servidor ou serviço externo. O usuário pode desativá-las a qualquer momento nas
-    configurações do sistema operacional.
-  </p>
+2.2 Dados enviados a terceiros
+Sugestões de receitas — Anthropic (Claude AI)
 
-  <h2>4. Permissões utilizadas</h2>
-  <ul>
-    <li><strong>POST_NOTIFICATIONS</strong> — para enviar alertas de validade (Android 13+).</li>
-    <li><strong>RECEIVE_BOOT_COMPLETED</strong> — para reagendar as notificações após reinicialização do dispositivo.</li>
-  </ul>
-  <p>Nenhuma dessas permissões é utilizada para coletar ou transmitir dados.</p>
+Quando você utiliza a funcionalidade "Sugestões de receitas", os nomes dos alimentos próximos do vencimento são enviados à API da Anthropic.
+O que é enviado: apenas os nomes dos alimentos em risco
+O que NÃO é enviado: datas, quantidades, fotos, localização ou dados pessoais
+Política da Anthropic: anthropic.com/privacy
+Você pode evitar o envio simplesmente não utilizando a funcionalidade de sugestões de receitas.
+Consulta de produtos — Open Food Facts
 
-  <h2>5. Serviços de terceiros</h2>
-  <p>
-    O aplicativo não integra SDKs de publicidade, analytics, redes sociais ou qualquer outro
-    serviço de terceiros que possa coletar dados do usuário.
-  </p>
+Quando você utiliza o scanner de código de barras, o código é enviado à API do Open Food Facts para identificar o produto.
+O que é enviado: o código de barras do produto
+Política do Open Food Facts: openfoodfacts.org/privacy
+3. Permissões utilizadas
+Permissão	Motivo
+Câmera	Tirar fotos dos itens e escanear código de barras
+Notificações	Enviar alertas sobre itens próximos ao vencimento
+Internet	Buscar sugestões de receitas e identificar produtos por código de barras
+Inicialização do dispositivo	Reagendar notificações após o celular ser reiniciado
+4. Dados que NÃO coletamos
+Nome, e-mail, telefone ou qualquer dado de identificação pessoal
+Localização geográfica do dispositivo
+Dados de uso ou analytics
+Informações de pagamento
+Dados de outros aplicativos
+5. Compartilhamento de dados
+Não vendemos, alugamos ou compartilhamos seus dados com terceiros para fins comerciais ou publicitários. Os únicos envios são os descritos na seção 2.2, somente quando você utiliza essas funcionalidades ativamente.
 
-  <h2>6. Crianças</h2>
-  <p>
-    O aplicativo não coleta dados de nenhum usuário, independentemente da idade, e é seguro para
-    uso por qualquer pessoa.
-  </p>
+6. Segurança
+Todos os seus dados são armazenados localmente no seu dispositivo com as proteções nativas do Android. Não mantemos servidores próprios com dados de usuários.
 
-  <h2>7. Alterações nesta política</h2>
-  <p>
-    Caso esta política seja alterada no futuro, a nova versão será publicada nesta mesma página com
-    a data de atualização revisada.
-  </p>
+7. Crianças
+O aplicativo não é direcionado a crianças menores de 13 anos e não coleta intencionalmente dados de crianças.
 
-  <h2>8. Contato</h2>
-  <p>
-    Em caso de dúvidas sobre esta política, entre em contato pelo e-mail:
-    <strong>thaniel.az@gmail.com</strong>
-  </p>
+8. Alterações nesta política
+Podemos atualizar esta política ocasionalmente. Em caso de mudanças significativas, você será notificado por meio de uma atualização do aplicativo.
 
-  <footer>
-    © 2026 Gerenciador de Alimentos. Todos os direitos reservados.
-  </footer>
+9. Contato
+E-mail: thaniel.az@gmail.com
 
-</body>
-</html>
+Esta política foi elaborada em conformidade com a LGPD (Lei nº 13.709/2018) e com os requisitos de privacidade da Google Play Store.
+
+© 2026 Gerenciador de Alimentos. Todos os direitos reservados.
